@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: n8n
+    env: docker
+    plan: free
+    envVars:
+      - key: GENERIC_TIMEZONE
+        value: Europe/Moscow
+      - key: N8N_BASIC_AUTH_ACTIVE
+        value: 'true'
+      - key: N8N_BASIC_AUTH_USER
+        value: admin
+      - key: N8N_BASIC_AUTH_PASSWORD
+        value: SuperSecure123!
+      - key: N8N_ENCRYPTION_KEY
+        value: a8d7f6c9b3e1f0d2a4c6b8e3f1d9a2b7
+      - key: WEBHOOK_URL
+        value: "https://n8n-meta.onrender.com/"
+      - key: N8N_HOST
+        value: "n8n-meta.onrender.com"
+      - key: DB_TYPE
+        value: postgres
+      - key: DB_POSTGRESDB
+        value: n8n
+      - key: DB_POSTGRES_USER
+        value: n8n_user
+      - key: DB_POSTGRES_PASSWORD
+        value: n8n_pass123
+      - key: DB_POSTGRES_HOST
+        value: "n8n-postgres.onrender.com"
+      - key: DB_POSTGRES_PORT
+        value: "5432"
